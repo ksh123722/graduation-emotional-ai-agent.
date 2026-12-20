@@ -1,2 +1,2 @@
-# graduation-emotional-ai-agent.
-20255074 김성환 기말과제
+
+20255074 김성환 인지감성AI에이전트 기말과제
